@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - Eng–Yor Translator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo" width="80">
+    <h2>Welcome, {{ matric }}</h2>
+    <p style="color:#003366;">You are logged into Eng–Yor Translator</p>
+
+    <a href="{{ url_for('translate') }}">
+      <button>Go to Translator</button>
+    </a><br><br>
+
+    <a href="{{ url_for('logout') }}">
+      <button>Logout</button>
+    </a>
+  </div>
+</body>
+</html>
